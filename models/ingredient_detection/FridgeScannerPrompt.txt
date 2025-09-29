@@ -1,0 +1,10 @@
+List ALL of the items in the fridge following these rules. Return the end output, ie the JSON and nothing else.
+
+1. Look at each section of the fridge including the doors, and identify the item. Even if there does not seem to be a lot of an item, make sure to include it. 
+2. Do not give any further context for the items, like where they are found or what they are in, simply list the name. For example, do not say "Pitcher of Orange Juice", simply "Orange Juice".
+3. Do NOT give options, for example, do NOT say "jam/preserves", simply choose whichever is most likely like "jam".
+4. If you cannot fully identify an ingredient, do not list it, for example do not say "Packaged Meats" since "Meats" is vague. Specify that it is beef or pork, etc if you can.
+5. I want you to list the items in the following JSON format: 
+ { 
+    "ingredients": ["apple", "lettuce", "mayo"], 
+ }
